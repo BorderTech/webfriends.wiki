@@ -19,6 +19,7 @@
 - Complex pages should be broken down into smaller page objects
 - When navigating return the page object for the next page
 - Pass the concrete widget test. If the concrete widget on a page changes the Page Object API should not change.
+- Avoid methods that include in their names the following words: click, type, getText, etc as these are most probably interacting with single elements
 
 ## References
 - https://martinfowler.com/bliki/PageObject.html
@@ -26,3 +27,4 @@
 - https://seleniumjava.com/2017/05/20/correct-and-incorrect-ways-of-creating-page-object-classes/
 - https://github.com/SeleniumHQ/selenium/wiki/PageObjects
 - https://mestachs.wordpress.com/2012/08/13/selenium-best-practices/
+- https://www.seleniumhq.org/docs/06_test_design_considerations.jsp
