@@ -1,6 +1,6 @@
 > If you have WebDriver APIs in your test methods, You're Doing It Wrong. -- Simon Stewart.
 
-> A Page Object is not about the HTML but about the application
+> A Page Object is not about the HTML but about the application use cases.
 
 ## What problem?
 - Brittle Unit Tests: Unit Tests interacting directly with HTML elements and WebDriver APIs are brittle and susceptible to UI changes.
